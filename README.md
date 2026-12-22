@@ -12,214 +12,66 @@
 
 </div>
 
-About Me
 
-I'm Salman Nomani, a software engineer focused on cloud engineering, AI-powered applications, and full-stack development.
 
-I enjoy designing and building systems that solve real problems — from secure cloud infrastructure and intelligent automation to AI-driven applications.
+👨‍💻 Engineering Focus
 
-My engineering interests include:
+I build cloud-native platforms, intelligent AI solutions, and secure software systems — combining architecture, automation, and application engineering to turn complex ideas into practical solutions.
 
-☁️ Cloud & Infrastructure: Designing secure, scalable cloud-native environments.
-
-🤖 AI Engineering: Building practical AI solutions, intelligent agents, and multimodal applications.
-
-⚙️ Software Engineering: Developing reliable backend services and useful applications.
-
-🔐 Cloud Security: Applying infrastructure-as-code, policy enforcement, identity management, and secure deployment practices.
-
-I value clean architecture, thoughtful engineering decisions, automation, and continuous learning.
-
-Technical Expertise
-
-<table> <tr> <td width="50%" valign="top">
-
-Cloud & DevOps
-
-<p> <img src="https://skillicons.dev/icons?i=azure,terraform,kubernetes,docker,githubactions,bash&theme=dark" alt="Cloud and DevOps technologies"/> </p>
-
-Microsoft Azure
-
-Terraform / Infrastructure as Code
-
-Kubernetes
-
-Docker
-
-GitHub Actions
-
-CI/CD automation
-
-</td> <td width="50%" valign="top">
-
-AI & Development
-
-<p> <img src="https://skillicons.dev/icons?i=python,js,fastapi,git,linux&theme=dark" alt="Development technologies"/> </p>
-
-Python
-
-JavaScript
-
-AI agents and LLM integration
-
-Multimodal search
-
-API development
-
-Backend engineering
-
-</td>
-</tr>
-</table>
-
-Security & Data
-
-<p>
-<img src="https://img.shields.io/badge/Open%20Policy%20Agent-0B1220?style=flat-square&logo=openpolicyagent&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes%20Security-0B1220?style=flat-square&logo=kubernetes&logoColor=326CE5"/>
-<img src="https://img.shields.io/badge/Cilium-0B1220?style=flat-square&logo=cilium&logoColor=F8A52B"/>
-<img src="https://img.shields.io/badge/Qdrant-0B1220?style=flat-square&logo=qdrant&logoColor=DC244C"/>
-<img src="https://img.shields.io/badge/KQL-0B1220?style=flat-square&logo=microsoftazure&logoColor=60A5FA"/>
-</p>
-
-Featured Projects
-
-A selection of projects demonstrating my work across cloud architecture, AI engineering, security, and application development.
+My work sits at the intersection of three areas:
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" align="center" valign="top">
 
-🔐 Secure AI Platform
+☁️ Cloud Engineering
 
-A Kubernetes-based platform hosting isolated AI workloads, with security-first infrastructure and controlled tenant access.
+Scalable infrastructure, cloud architecture, automation, and DevOps.
 
-Highlights
+</td> <td width="33%" align="center" valign="top">
 
-Azure Kubernetes Service
+🤖 AI Engineering
 
-Gatekeeper admission policies
-
-Cilium network security
-
-Workload identity
-
-Private endpoints and Key Vault
-
-Explore repository →
+LLM-powered applications, intelligent agents, RAG, and multimodal systems.
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" align="center" valign="top">
 
-🔎 Multimodal Catalog Search
+🔐 Security
 
-An AI-powered product discovery system supporting both text and image-based search.
-
-Highlights
-
-CLIP-family embeddings
-
-Qdrant vector database
-
-API-based search architecture
-
-Azure Container Apps
-
-API Management
-
-Explore repository →
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-🎙️ Arabic Voice Assistant
-
-An Arabic voice assistant combining speech recognition, language models, and speech synthesis.
-
-Highlights
-
-Faster-Whisper
-
-LLM integration
-
-Piper text-to-speech
-
-Containerized deployment
-
-Kubernetes
-
-Explore repository →
-
-</td>
-<td width="50%" valign="top">
-
-📝 Meeting Summarizer
-
-An AI-powered meeting processing workflow that transforms recordings into structured summaries and action items.
-
-Highlights
-
-Azure Blob Storage
-
-Azure Functions
-
-Whisper / Azure Speech
-
-LLM processing
-
-Cosmos DB
-
-Explore repository →
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-🤖 Ticket Triage Agent
-
-An event-driven AI workflow for analyzing support tickets, retrieving relevant knowledge, and automating ticket handling.
-
-Highlights
-
-Azure Service Bus
-
-Azure Functions
-
-LLM and RAG
-
-Cosmos DB
-
-Event Grid
-
-Explore repository →
-
-</td>
-<td width="50%" valign="top">
-
-🛡️ KQL Threat Detection Lab
-
-A security engineering project focused on threat detection and monitoring in Azure environments.
-
-Highlights
-
-Kusto Query Language
-
-Microsoft Sentinel
-
-MITRE ATT&CK mapping
-
-Detection rule testing
-
-Security analytics
-
-Explore repository →
+Cloud security, Kubernetes hardening, identity, and policy enforcement.
 
 </td>
 </tr>
 </table>
+
+⚡ Technology Stack
+
+<div align="center">
+
+CLOUD & INFRASTRUCTURE
+
+<img src="https://skillicons.dev/icons?i=azure,terraform,kubernetes,docker,linux,bash&theme=dark" />
+
+DEVELOPMENT & AI
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,dotnet,fastapi,git&theme=dark" />
+
+PLATFORM ENGINEERING & SECURITY
+
+<img src="https://skillicons.dev/icons?i=githubactions,github,vscode&theme=dark" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/OpenAI-0B1220?style=flat-square&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/Qdrant-0B1220?style=flat-square&logo=qdrant&logoColor=DC244C" /> <img src="https://img.shields.io/badge/Cilium-0B1220?style=flat-square&logo=cilium&logoColor=F8A52B" /> <img src="https://img.shields.io/badge/Open_Policy_Agent-0B1220?style=flat-square&logo=openpolicyagent&logoColor=white" /> <img src="https://img.shields.io/badge/KQL-0B1220?style=flat-square&logo=microsoftazure&logoColor=60A5FA" />
+
+</div>
+
+<div align="center">
+
+Architecture-minded. Automation-driven. Always building.
+
+</div>
 
 GitHub Activity
 
