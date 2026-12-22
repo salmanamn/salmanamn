@@ -1,115 +1,248 @@
+
+
+<!--   Salman Nomani | GitHub Profile   Design: Premium dark / midnight blue   Motion: Subtle typing header + animated banner -->
+
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · salmanamn</sub></p>
-<h1>Salman Nomani</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1220,50:172554,100:2563EB&text=Salman%20Nomani&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Cloud%20%7C%20AI%20%7C%20Software%20Engineering&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Salman Nomani profile banner"/>
 
-<p><a href="https://github.com/salmanamn">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/101172597?v=4" width="180" alt="Salman Nomani GitHub avatar" />
-</td>
-</tr>
-</table>
+<a href="https://readme-typing-svg.demolab.com">   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+secure+cloud-native+systems;Engineering+practical+AI+solutions;Turning+complex+ideas+into+working+software" alt="Animated introduction"/> </a>
+
+<p>   <a href="https://salmanamn.github.io/"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" alt="Portfolio"/></a>   <a href="https://www.linkedin.com/in/salmannomani/"><img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/></a>   <a href="https://github.com/salmanamn"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/></a> </p>
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+About Me
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · HCL · JavaScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>12 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>445 contributions · 78 active days</p></td>
-</tr>
-</table>
+I'm Salman Nomani, a software engineer focused on cloud engineering, AI-powered applications, and full-stack development.
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+I enjoy designing and building systems that solve real problems — from secure cloud infrastructure and intelligent automation to AI-driven applications.
 
-<h2>Proof at a glance</h2>
+My engineering interests include:
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>12</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>445</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+☁️ Cloud & Infrastructure: Designing secure, scalable cloud-native environments.
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=salmanamn"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=salmanamn&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101172597%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=salmanamn&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101172597%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Salman Nomani GitHub proof metrics" />
-</picture></a>
-</p>
+🤖 AI Engineering: Building practical AI solutions, intelligent agents, and multimodal applications.
 
-<h2>Selected work</h2>
+⚙️ Software Engineering: Developing reliable backend services and useful applications.
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=salmanamn&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101172597%3Fv%3D4&repos=salmanamn%2Fmultimodal-catalog-search%2Csalmanamn%2Fsecure-ai-platform%2Csalmanamn%2Fmeeting-summarizer%2Csalmanamn%2Farabic-voice-assistant&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=salmanamn&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101172597%3Fv%3D4&repos=salmanamn%2Fmultimodal-catalog-search%2Csalmanamn%2Fsecure-ai-platform%2Csalmanamn%2Fmeeting-summarizer%2Csalmanamn%2Farabic-voice-assistant&v=recruiter-projects-1&mode=dark" width="100%" alt="Salman Nomani selected projects" />
-</picture>
+🔐 Cloud Security: Applying infrastructure-as-code, policy enforcement, identity management, and secure deployment practices.
+
+I value clean architecture, thoughtful engineering decisions, automation, and continuous learning.
+
+Technical Expertise
+
+<table> <tr> <td width="50%" valign="top">
+
+Cloud & DevOps
+
+<p> <img src="https://skillicons.dev/icons?i=azure,terraform,kubernetes,docker,githubactions,bash&theme=dark" alt="Cloud and DevOps technologies"/> </p>
+
+Microsoft Azure
+
+Terraform / Infrastructure as Code
+
+Kubernetes
+
+Docker
+
+GitHub Actions
+
+CI/CD automation
+
+</td> <td width="50%" valign="top">
+
+AI & Development
+
+<p> <img src="https://skillicons.dev/icons?i=python,js,fastapi,git,linux&theme=dark" alt="Development technologies"/> </p>
+
+Python
+
+JavaScript
+
+AI agents and LLM integration
+
+Multimodal search
+
+API development
+
+Backend engineering
+
 </td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/salmanamn/multimodal-catalog-search">multimodal-catalog-search</a></h3>
-<p>Text and image search over a product catalog: CLIP-family embeddings, Qdrant, an API for Container Apps behind API Management</p>
-<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/salmanamn/multimodal-catalog-search">Read the repository →</a></p>
+</tr>
+</table>
+
+Security & Data
+
+<p>
+<img src="https://img.shields.io/badge/Open%20Policy%20Agent-0B1220?style=flat-square&logo=openpolicyagent&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kubernetes%20Security-0B1220?style=flat-square&logo=kubernetes&logoColor=326CE5"/>
+<img src="https://img.shields.io/badge/Cilium-0B1220?style=flat-square&logo=cilium&logoColor=F8A52B"/>
+<img src="https://img.shields.io/badge/Qdrant-0B1220?style=flat-square&logo=qdrant&logoColor=DC244C"/>
+<img src="https://img.shields.io/badge/KQL-0B1220?style=flat-square&logo=microsoftazure&logoColor=60A5FA"/>
+</p>
+
+Featured Projects
+
+A selection of projects demonstrating my work across cloud architecture, AI engineering, security, and application development.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+🔐 Secure AI Platform
+
+A Kubernetes-based platform hosting isolated AI workloads, with security-first infrastructure and controlled tenant access.
+
+Highlights
+
+Azure Kubernetes Service
+
+Gatekeeper admission policies
+
+Cilium network security
+
+Workload identity
+
+Private endpoints and Key Vault
+
+Explore repository →
+
+</td>
+<td width="50%" valign="top">
+
+🔎 Multimodal Catalog Search
+
+An AI-powered product discovery system supporting both text and image-based search.
+
+Highlights
+
+CLIP-family embeddings
+
+Qdrant vector database
+
+API-based search architecture
+
+Azure Container Apps
+
+API Management
+
+Explore repository →
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+🎙️ Arabic Voice Assistant
+
+An Arabic voice assistant combining speech recognition, language models, and speech synthesis.
+
+Highlights
+
+Faster-Whisper
+
+LLM integration
+
+Piper text-to-speech
+
+Containerized deployment
+
+Kubernetes
+
+Explore repository →
+
+</td>
+<td width="50%" valign="top">
+
+📝 Meeting Summarizer
+
+An AI-powered meeting processing workflow that transforms recordings into structured summaries and action items.
+
+Highlights
+
+Azure Blob Storage
+
+Azure Functions
+
+Whisper / Azure Speech
+
+LLM processing
+
+Cosmos DB
+
+Explore repository →
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+🤖 Ticket Triage Agent
+
+An event-driven AI workflow for analyzing support tickets, retrieving relevant knowledge, and automating ticket handling.
+
+Highlights
+
+Azure Service Bus
+
+Azure Functions
+
+LLM and RAG
+
+Cosmos DB
+
+Event Grid
+
+Explore repository →
+
+</td>
+<td width="50%" valign="top">
+
+🛡️ KQL Threat Detection Lab
+
+A security engineering project focused on threat detection and monitoring in Azure environments.
+
+Highlights
+
+Kusto Query Language
+
+Microsoft Sentinel
+
+MITRE ATT&CK mapping
+
+Detection rule testing
+
+Security analytics
+
+Explore repository →
+
 </td>
 </tr>
 </table>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/salmanamn/secure-ai-platform">secure-ai-platform</a></h3><p>One AKS platform hosting three AI workloads as isolated tenants: Gatekeeper admission that fails closed, Cilium FQDN egress, every data service behind</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/salmanamn/meeting-summarizer">meeting-summarizer</a></h3><p>Meeting recordings to decisions, action items and open questions: Blob storage, Functions, Whisper or Azure Speech, an LLM, Cosmos DB</p><p><sub>Python · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/salmanamn/arabic-voice-assistant">arabic-voice-assistant</a></h3><p>Arabic voice assistant: faster-whisper, an LLM and Piper, from a laptop to Kubernetes</p><p><sub>Python · ⭐ 0</sub></p></td>
-</tr>
-</table>
+GitHub Activity
 
-<h2>Technical toolkit</h2>
+<div align="center">
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=salmanamn&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101172597%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=salmanamn&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101172597%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Salman Nomani technology stack" />
-</picture>
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=salmanamn&show_icons=true&hide_border=true&bg_color=0B1220&title_color=60A5FA&icon_color=8B5CF6&text_color=CBD5E1&rank_icon=github" height="165" alt="GitHub statistics"/>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>63% of public code</sub></td>
-<td width="20%" align="center"><strong>HCL</strong><br /><sub>12% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>11% of public code</sub></td>
-<td width="20%" align="center"><strong>Shell</strong><br /><sub>6% of public code</sub></td>
-<td width="20%" align="center"><strong>Open Policy Agent</strong><br /><sub>5% of public code</sub></td>
-</tr>
-</table>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salmanamn&layout=compact&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1" height="165" alt="Most used languages"/>
 
-<h2>Consistency signal</h2>
+<img src="https://streak-stats.demolab.com?user=salmanamn&hide_border=true&background=0B1220&ring=60A5FA&fire=8B5CF6&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8" width="70%" alt="GitHub contribution streak"/>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=salmanamn&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101172597%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=salmanamn&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F101172597%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Salman Nomani contribution activity" />
-</picture>
-</p>
+</div>
 
-<hr />
+Let's Connect
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/salmanamn">GitHub</a></td>
-</tr>
-</table>
+I'm always interested in meaningful engineering challenges, innovative products, and opportunities to build impactful technology.
 
-<p align="center"><sub>Salman Nomani · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=salmanamn">GitSkins</a></sub></p>
+<p align="center">   <a href="https://www.linkedin.com/in/salmannomani/">     <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-172554?style=for-the-badge&logo=linkedin&logoColor=white"/>   </a>   <a href="https://salmanamn.github.io/">     <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-172554?style=for-the-badge&logo=googlechrome&logoColor=white"/>   </a> </p>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0B1220&height=100&section=footer" width="100%" alt="Decorative footer"/>
+
+<sub>Designed with purpose. Built with curiosity. Always improving.</sub>
+
+</div>
