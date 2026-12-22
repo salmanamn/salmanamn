@@ -1,100 +1,133 @@
+ <div align="center">
 
+<a href="https://github.com/salmanamn">   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:14213D,100:0077B6&height=220&section=header&text=Salman%20Nomani&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%7C%20AI%20%7C%20Software%20Engineering&descAlignY=58&descSize=18" width="100%" /> </a>
 
-<!--   Salman Nomani | GitHub Profile   Design: Premium dark / midnight blue   Motion: Subtle typing header + animated banner -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1220,50:172554,100:2563EB&text=Salman%20Nomani&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Cloud%20%7C%20AI%20%7C%20Software%20Engineering&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Salman Nomani profile banner"/>
-
-<a href="https://readme-typing-svg.demolab.com">   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+secure+cloud-native+systems;Engineering+practical+AI+solutions;Turning+complex+ideas+into+working+software" alt="Animated introduction"/> </a>
-
-<p>   <a href="https://salmanamn.github.io/"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" alt="Portfolio"/></a>   <a href="https://www.linkedin.com/in/salmannomani/"><img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/></a>   <a href="https://github.com/salmanamn"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/></a> </p>
-
-</div>
-
-
-
-👨‍💻 Engineering Focus
-
-I build cloud-native platforms, intelligent AI solutions, and secure software systems — combining architecture, automation, and application engineering to turn complex ideas into practical solutions.
-
-My work sits at the intersection of three areas:
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-
-☁️ Cloud Engineering
-
-Scalable infrastructure, cloud architecture, automation, and DevOps.
-
-</td> <td width="33%" align="center" valign="top">
-
-🤖 AI Engineering
-
-LLM-powered applications, intelligent agents, RAG, and multimodal systems.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-🔐 Security
-
-Cloud security, Kubernetes hardening, identity, and policy enforcement.
-
-</td>
-</tr>
-</table>
-
-⚡ Technology Stack
-
-<div align="center">
-
-CLOUD & INFRASTRUCTURE
-
-<img src="https://skillicons.dev/icons?i=azure,terraform,kubernetes,docker,linux,bash&theme=dark" />
-
-DEVELOPMENT & AI
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,dotnet,fastapi,git&theme=dark" />
-
-PLATFORM ENGINEERING & SECURITY
-
-<img src="https://skillicons.dev/icons?i=githubactions,github,vscode&theme=dark" />
+<a href="https://readme-typing-svg.demolab.com">   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+intelligent+cloud-powered+solutions;Turning+complex+problems+into+clean+software;Exploring+AI%2C+automation%2C+and+cloud+architecture" alt="Typing SVG" /> </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/OpenAI-0B1220?style=flat-square&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/Qdrant-0B1220?style=flat-square&logo=qdrant&logoColor=DC244C" /> <img src="https://img.shields.io/badge/Cilium-0B1220?style=flat-square&logo=cilium&logoColor=F8A52B" /> <img src="https://img.shields.io/badge/Open_Policy_Agent-0B1220?style=flat-square&logo=openpolicyagent&logoColor=white" /> <img src="https://img.shields.io/badge/KQL-0B1220?style=flat-square&logo=microsoftazure&logoColor=60A5FA" />
+<a href="https://github.com/salmanamn">   <img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white" /> </a> <a href="https://www.linkedin.com/in/salmannomani/">   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a>
 
 </div>
 
 <div align="center">
 
-Architecture-minded. Automation-driven. Always building.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0077B6,100:38BDF8&height=2&section=header" width="100%"/>
 
 </div>
 
-GitHub Activity
+<img src="https://img.shields.io/badge/01-ABOUT%20ME-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" />
+
+I'm a Cloud AI & Software Engineer interested in designing and building practical technology solutions that combine cloud infrastructure, artificial intelligence, and software development.
+
+My focus is on creating systems that are scalable, secure, maintainable, and genuinely useful.
+
+☁️ Designing and working with cloud-native environments.
+
+🤖 Exploring AI-powered applications and intelligent automation.
+
+💻 Building software solutions and backend services.
+
+🔐 Interested in cloud security, platform engineering, and automation.
+
+🚀 Continuously learning, experimenting, and building.
+
+<br/>
+
+<img src="https://img.shields.io/badge/02-ENGINEERING%20FOCUS-0D1117?style=for-the-badge&logo=target&logoColor=38BDF8" />
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=salmanamn&show_icons=true&hide_border=true&bg_color=0B1220&title_color=60A5FA&icon_color=8B5CF6&text_color=CBD5E1&rank_icon=github" height="165" alt="GitHub statistics"/>
+Cloud Infrastructure · Artificial Intelligence · Software Engineering
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salmanamn&layout=compact&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=CBD5E1" height="165" alt="Most used languages"/>
+<br/>
 
-<img src="https://streak-stats.demolab.com?user=salmanamn&hide_border=true&background=0B1220&ring=60A5FA&fire=8B5CF6&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8" width="70%" alt="GitHub contribution streak"/>
+<img src="https://img.shields.io/badge/CLOUD%20ENGINEERING-14213D?style=for-the-badge&logo=microsoftazure&logoColor=38BDF8" /> <img src="https://img.shields.io/badge/AI%20ENGINEERING-14213D?style=for-the-badge&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/CLOUD%20SECURITY-14213D?style=for-the-badge&logo=letsencrypt&logoColor=white" />
+
+<br/><br/>
+
+Building reliable infrastructure and intelligent applications through engineering.
 
 </div>
 
-Let's Connect
+<br/>
 
-I'm always interested in meaningful engineering challenges, innovative products, and opportunities to build impactful technology.
+<img src="https://img.shields.io/badge/03-TECHNOLOGY%20STACK-0D1117?style=for-the-badge&logo=stackshare&logoColor=38BDF8" />
 
-<p align="center">   <a href="https://www.linkedin.com/in/salmannomani/">     <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-172554?style=for-the-badge&logo=linkedin&logoColor=white"/>   </a>   <a href="https://salmanamn.github.io/">     <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-172554?style=for-the-badge&logo=googlechrome&logoColor=white"/>   </a> </p>
+☁️ Cloud & Infrastructure
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=azure,terraform,kubernetes,docker,linux,bash&theme=dark" />
+</div>
+
+💻 Software Development
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,dotnet,fastapi,git&theme=dark" />
+</div>
+
+🤖 AI & Intelligent Systems
+
+<div align="left">   <img src="https://img.shields.io/badge/LLM%20Integration-1E293B?style=for-the-badge&logo=openai&logoColor=white" />   <img src="https://img.shields.io/badge/RAG%20Systems-1E293B?style=for-the-badge&logo=databricks&logoColor=FF3621" />   <img src="https://img.shields.io/badge/Vector%20Search-1E293B?style=for-the-badge&logo=elasticsearch&logoColor=white" /> </div>
+
+🔐 Security & Platform Engineering
+
+<div align="left">   <img src="https://img.shields.io/badge/Cilium-1E293B?style=for-the-badge&logo=cilium&logoColor=F8C517" />   <img src="https://img.shields.io/badge/Open%20Policy%20Agent-1E293B?style=for-the-badge&logo=opa&logoColor=7D5FFF" />   <img src="https://img.shields.io/badge/GitHub%20Actions-1E293B?style=for-the-badge&logo=githubactions&logoColor=2088FF" />   <img src="https://img.shields.io/badge/KQL-1E293B?style=for-the-badge&logo=microsoft&logoColor=38BDF8" /> </div>
+
+<br/>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0B1220&height=100&section=footer" width="100%" alt="Decorative footer"/>
+The tools are important. The ability to solve problems with them matters more.
 
-<sub>Designed with purpose. Built with curiosity. Always improving.</sub>
+</div>
+
+<img src="https://img.shields.io/badge/04-FEATURED%20PROJECTS-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" />
+
+A selection of projects and engineering experiments across AI, cloud, automation, and security.
+
+<div align="center">
+
+<a href="https://github.com/salmanamn/secure-ai-platform">   <img src="https://github-readme-stats.vercel.app/api/pin/?username=salmanamn&repo=secure-ai-platform&theme=github_dark&hide_border=true&bg_color=0D1117" /> </a> <a href="https://github.com/salmanamn/multimodal-catalog-search">   <img src="https://github-readme-stats.vercel.app/api/pin/?username=salmanamn&repo=multimodal-catalog-search&theme=github_dark&hide_border=true&bg_color=0D1117" /> </a> <a href="https://github.com/salmanamn/arabic-voice-assistant">   <img src="https://github-readme-stats.vercel.app/api/pin/?username=salmanamn&repo=arabic-voice-assistant&theme=github_dark&hide_border=true&bg_color=0D1117" /> </a> <a href="https://github.com/salmanamn/meeting-summarizer">   <img src="https://github-readme-stats.vercel.app/api/pin/?username=salmanamn&repo=meeting-summarizer&theme=github_dark&hide_border=true&bg_color=0D1117" /> </a> <a href="https://github.com/salmanamn/ticket-triage-agent">   <img src="https://github-readme-stats.vercel.app/api/pin/?username=salmanamn&repo=ticket-triage-agent&theme=github_dark&hide_border=true&bg_color=0D1117" /> </a> <a href="https://github.com/salmanamn/kql-threat-detection-lab">   <img src="https://github-readme-stats.vercel.app/api/pin/?username=salmanamn&repo=kql-threat-detection-lab&theme=github_dark&hide_border=true&bg_color=0D1117" /> </a>
+
+</div>
+
+<img src="https://img.shields.io/badge/05-GITHUB%20ACTIVITY-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" />
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=salmanamn&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&rank_icon=github" /> <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=salmanamn&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+
+<br/><br/>
+
+<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salmanamn&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=38BDF8" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=salmanamn&bg_color=0D1117&color=38BDF8&line=0077B6&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+<img src="https://img.shields.io/badge/06-LET'S%20CONNECT-0D1117?style=for-the-badge&logo=handshake&logoColor=38BDF8" />
+
+<div align="center">
+
+Interested in cloud engineering, AI applications, software architecture, or building something meaningful?
+
+Let's connect and exchange ideas.
+
+<br/>
+
+<a href="https://github.com/salmanamn">   <img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white" /> </a> <a href="https://www.linkedin.com/">   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=salmanamn&style=for-the-badge&color=0077B6&label=PROFILE+VIEWS" />
+
+<br/><br/>
+
+Engineering the future, one solution at a time.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,50:14213D,100:0D1117&height=120&section=footer" width="100%" />
 
 </div>
