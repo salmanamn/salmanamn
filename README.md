@@ -11,8 +11,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+intelligent+cloud-powered+solutions;Turning+complex+problems+into+clean+software;Exploring+AI%2C+automation%2C+and+cloud+architecture" alt="Typing SVG" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-salmanamn-181717?style=flat-square&logo=github)](https://github.com/salmanamn)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![Azure](https://img.shields.io/badge/Azure-Solutions%20Architect%20Expert-0078D4?style=flat-square&logo=microsoftazure)](YOUR_CERTIFICATION_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/salmannomani/)
+[![Azure](https://img.shields.io/badge/Azure-Solutions%20Architect%20Expert-0078D4?style=flat-square&logo=microsoftazure)](https://learn.microsoft.com/api/credentials/share/en-gb/SalmanNomani-4964/39F91D8EBB1E079C?sharingId=E7EB0C0D34B81E34)
 
 </div>
 
@@ -41,16 +41,6 @@
 </div>
 
 ### Featured Projects
-
-
-
-<h2>Featured Projects</h2>
-
-<p>
-  <sub>SELECTED WORK · 04 PROJECTS</sub>
-</p>
-
-<br/>
 
 <h3>🛡️ Secure AI Platform</h3>
 
@@ -98,10 +88,6 @@
   <a href="https://github.com/salmanamn/arabic-voice-assistant">Explore project ↗</a>
 </p>
 
-<hr/>
-
-
-
 ---
 
 ### GitHub Analytics
@@ -130,7 +116,7 @@
 
 Open to interesting projects, collaboration, and engineering opportunities.
 
-[GitHub](https://github.com/salmanamn) · [LinkedIn](YOUR_LINKEDIN_URL)
+[GitHub](https://github.com/salmanamn) · [LinkedIn](https://www.linkedin.com/in/salmannomani/)
 
 <sub>Designed & built by Salman Nomani</sub>
 
